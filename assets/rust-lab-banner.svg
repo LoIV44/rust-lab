@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="380" viewBox="0 0 1320 380" role="img" aria-labelledby="t d">
+<title id="t">Rust Lab by LoIV44</title>
+<desc id="d">Warm orange circuit traces cross a dark field of woven squares.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101719"/><stop offset="1" stop-color="#192a29"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c0cfbb" opacity=".25"/></pattern>
+  <pattern id="weave" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M6 0H14V20H6ZM26 20H34V40H26Z" fill="#bd7855"/>
+    <path d="M0 26H20V34H0ZM20 6H40V14H20Z" fill="#79a98d"/>
+    <path d="M8 1V19M28 21V39M2 28H18M22 8H38" stroke="#fcddba" opacity=".28"/>
+  </pattern>
+  <clipPath id="right"><path d="M778 55H1203L1257 109V325H832L778 271Z"/></clipPath>
+</defs>
+<rect width="1320" height="380" rx="22" fill="url(#bg)"/>
+<rect x="20" y="20" width="1280" height="340" rx="11" stroke="#557068" fill="none"/>
+<rect x="33" y="33" width="1254" height="314" rx="4" fill="url(#grid)"/>
+<path d="M778 55H1203L1257 109V325H832L778 271Z" fill="#14201f" stroke="#6a8b77" stroke-width="1.5"/>
+<g clip-path="url(#right)">
+  <path d="M770 54H1260V328H770Z" fill="url(#weave)" opacity=".31"/>
+  <path d="M752 242H864V154H952V211H1053V116H1184V172H1272" fill="none" stroke="#172222" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M752 242H864V154H952V211H1053V116H1184V172H1272" fill="none" stroke="#f0a469" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M785 290H921V264H1101V242H1210V218H1280" fill="none" stroke="#8bc8a9" stroke-width="2" stroke-dasharray="4 6"/>
+  <g fill="#ffd490" stroke="#182423" stroke-width="6">
+    <circle cx="864" cy="154" r="9"/><circle cx="952" cy="211" r="9"/><circle cx="1053" cy="116" r="9"/><circle cx="1184" cy="172" r="13"/>
+  </g>
+</g>
+<g font-family="DejaVu Sans Mono,monospace">
+  <rect x="74" y="70" width="10" height="10" rx="2" fill="#f0a469"/>
+  <text x="99" y="81" font-size="17" letter-spacing="3" fill="#95c1a7">LOIV44 / WORKBENCH</text>
+  <text x="69" y="207" font-size="112" font-weight="700" letter-spacing="-7" fill="#fff1d2">Rust Lab</text>
+  <text x="78" y="255" font-size="23" fill="#c0d1c3">Small Rust projects, ready to run.</text>
+  <path d="M76 287H697" stroke="#557068"/>
+  <text x="77" y="315" font-size="15" letter-spacing="2" fill="#efa773">TOOLS</text>
+  <text x="193" y="315" font-size="15" letter-spacing="2" fill="#a2c9ad">GAMES</text>
+  <text x="308" y="315" font-size="15" letter-spacing="2" fill="#efa773">GENERATIVE ART</text>
+  <text x="528" y="315" font-size="15" letter-spacing="2" fill="#a2c9ad">EXPERIMENTS</text>
+</g>
+</svg>

@@ -1,2 +1,31 @@
-# rust-lab
-A daily shelf of small Rust projects: tools, games, generative art, and experiments.
+![Rust Lab by LoIV44: small Rust projects, ready to run](assets/rust-lab-banner.svg)
+
+# Rust Lab
+
+A daily shelf of small Rust projects. Some are useful, some are playable, and some just make something nice to look at. Each project has its own quick start and an example you can try.
+
+## Start here
+
+| Project | Kind | Try it |
+| :--- | :--- | :--- |
+| [Signal Garden](https://github.com/LoIV44/signal-garden) | Terminal puzzle | Rotate tiles until sunlight reaches the flower. Start with `cargo run --release -- --tutorial`. |
+| [Seed Loom](https://github.com/LoIV44/seed-loom) | Generative art | Turn an integer into a woven SVG. Run `cargo run --release -- --seed 44 --palette ember > cloth.svg`, then open `cloth.svg`. |
+
+## Daily archive
+
+| Date (UTC+8) | Project | What it does |
+| :--- | :--- | :--- |
+| 2026-12-16 | [Signal Garden](https://github.com/LoIV44/signal-garden) | A solvable daily light-routing puzzle that works offline. |
+| 2026-12-16 | [Seed Loom](https://github.com/LoIV44/seed-loom) | Repeatable textile patterns with woven crossings and fringe. |
+
+New entries live under `projects/YYYY-MM-DD-name/`. The two launch projects keep their original repositories.
+
+## Run locally
+
+Open a project folder and follow its README. Most projects use only the Rust standard library. For the offline projects, run the tests with:
+
+```sh
+cargo test --locked --offline
+```
+
+Projects are added to the archive after they build and their tests pass.
