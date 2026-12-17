@@ -17,6 +17,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | :--- | :--- | :--- |
 | 2026-12-16 | [Signal Garden](https://github.com/LoIV44/signal-garden) | A solvable daily light-routing puzzle that works offline. |
 | 2026-12-16 | [Seed Loom](https://github.com/LoIV44/seed-loom) | Repeatable textile patterns with woven crossings and fringe. |
+| 2026-12-17 | [FoldFence](projects/2026-12-17-foldfence/README.md) | Compare split manifests and ordered label columns offline. |
 
 New entries live under `projects/YYYY-MM-DD-name/`. The two launch projects keep their original repositories.
 
