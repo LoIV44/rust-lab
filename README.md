@@ -18,6 +18,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | 2026-12-16 | [Signal Garden](https://github.com/LoIV44/signal-garden) | A solvable daily light-routing puzzle that works offline. |
 | 2026-12-16 | [Seed Loom](https://github.com/LoIV44/seed-loom) | Repeatable textile patterns with woven crossings and fringe. |
 | 2026-12-17 | [FoldFence](https://github.com/LoIV44/foldfence) | Compare split manifests and ordered label columns offline. |
+| 2026-12-18 | [Sandfall](https://github.com/LoIV44/sandfall) | Drop grains onto a grid and export the stabilized sandpile as an SVG. |
 
 Every project lives in its own repository under LoIV44. Rust Lab is the index.
 
