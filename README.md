@@ -20,6 +20,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | 2026-12-17 | [FoldFence](https://github.com/LoIV44/foldfence) | Compare split manifests and ordered label columns offline. |
 | 2026-12-18 | [Sandfall](https://github.com/LoIV44/sandfall) | Drop grains onto a grid and export the stabilized sandpile as an SVG. |
 | 2026-12-19 | [Shadow Stamp](https://github.com/LoIV44/shadow-stamp) | Deduce a hidden 5 × 5 image from row totals, column totals, and two stamp clues. |
+| 2026-12-20 | [Glyph Lantern](https://github.com/LoIV44/glyph-lantern) | Spot invisible characters in UTF-8 text without modifying it. |
 
 Every project lives in its own repository under LoIV44. Rust Lab is the index.
 
