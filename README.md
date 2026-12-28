@@ -24,6 +24,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | 2026-12-24 | [Loop Tide](https://github.com/LoIV44/loop-tide) | Arrange custom percussion patterns and export a standard MIDI clip. |
 | 2026-12-26 | [Byte Label](https://github.com/LoIV44/byte-label) | Check exact file lengths against decimal or binary upload limits. |
 | 2026-12-27 | [Day Quilt](https://github.com/LoIV44/day-quilt) | Find free blocks in a busy day without double-counting overlaps. |
+| 2026-12-28 | [Contour Steps](https://github.com/LoIV44/contour-steps) | Turn a seed into a fictional topographic postcard with nine contour levels. |
 
 Every project lives in its own repository under LoIV44. Rust Lab is the index.
 
