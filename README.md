@@ -25,6 +25,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | 2026-12-26 | [Byte Label](https://github.com/LoIV44/byte-label) | Check exact file lengths against decimal or binary upload limits. |
 | 2026-12-27 | [Day Quilt](https://github.com/LoIV44/day-quilt) | Find free blocks in a busy day without double-counting overlaps. |
 | 2026-12-28 | [Contour Steps](https://github.com/LoIV44/contour-steps) | Turn a seed into a fictional topographic postcard with nine contour levels. |
+| 2026-12-29 | [Tile Drift](https://github.com/LoIV44/tile-drift) | Solve a repeatable, reversible 15-tile sliding puzzle offline. |
 
 Every project lives in its own repository under LoIV44. Rust Lab is the index.
 
