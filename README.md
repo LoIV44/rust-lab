@@ -28,6 +28,7 @@ A daily shelf of small Rust projects. Some are useful, some are playable, and so
 | 2026-12-29 | [Tile Drift](https://github.com/LoIV44/tile-drift) | Solve a repeatable, reversible 15-tile sliding puzzle offline. |
 | 2026-12-30 | [Wayline](https://github.com/LoIV44/wayline) | Find a minimum-cost route across weighted ASCII terrain. |
 | 2027-01-01 | [Quire Map](https://github.com/LoIV44/quire-map) | Plan folded booklet page order, signatures, and final blank slots. |
+| 2027-01-02 | [Cue Ledger](https://github.com/LoIV44/cue-ledger) | Convert ordered segment durations into exact cumulative chapter timestamps. |
 
 Every project lives in its own repository under LoIV44. Rust Lab is the index.
 
